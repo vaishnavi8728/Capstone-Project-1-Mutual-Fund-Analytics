@@ -1,0 +1,57 @@
+BLUESTOCK DAY 1 DATA QUALITY SUMMARY
+Total CSV files found: 11
+
+Dataset: 01_fund_master
+Shape: (40, 15)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 02_nav_history
+Shape: (46000, 3)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 03_aum_by_fund_house
+Shape: (90, 5)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 04_monthly_sip_inflows
+Shape: (48, 6)
+Missing values: 12
+Duplicate rows: 0
+
+Dataset: 05_category_inflows
+Shape: (144, 3)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 06_industry_folio_count
+Shape: (21, 6)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 07_scheme_performance
+Shape: (40, 19)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 08_investor_transactions
+Shape: (32778, 13)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 09_portfolio_holdings
+Shape: (322, 8)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: 10_benchmark_indices
+Shape: (8050, 3)
+Missing values: 0
+Duplicate rows: 0
+
+Dataset: live_nav_data
+Shape: (20619, 4)
+Missing values: 0
+Duplicate rows: 0
